@@ -4,7 +4,7 @@ A single LangGraph agent that takes a plain-English goal, researches the latest 
 summarizes the top stories, writes an HTML/Markdown newsletter, critiques and improves its own draft,
 and "sends" it (saved to disk + printed). Toggle between **Fully Autonomous** and **Human-in-the-Loop**.
 
-**Live demo:** <add your Streamlit URL here> &nbsp;|&nbsp; **Repo:** <add your GitHub URL here>
+**Live demo:** [https://ai-newsletter-agent-pvhjzjp3s2huhhqyzwjcon.streamlit.app](https://ai-newsletter-agent-pvhjzjp3s2huhhqyzwjcon.streamlit.app/) | **Repo:** [github.com/anshugupta742/ai-newsletter-agent](https://github.com/anshugupta742/ai-newsletter-agent)
 
 ```python
 from newsletter_agent import run_newsletter_agent
