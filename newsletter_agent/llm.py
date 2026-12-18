@@ -5,7 +5,7 @@ import os
 from typing import Any
 
 DEFAULT_MODELS = {
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-3.5-flash-lite",
     "openai": "gpt-4o-mini",
     "anthropic": "claude-sonnet-5-5",
     "ollama": "llama3.1",
